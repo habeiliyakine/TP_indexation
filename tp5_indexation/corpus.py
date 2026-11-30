@@ -1,6 +1,4 @@
 
-# Corpus de documents pour le TP5
-
 CORPUS = {
 
     "D1": "blockchain " * 20,
